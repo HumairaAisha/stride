@@ -1,10 +1,11 @@
 import './index.css'
+import LandingPage from './Pages/LandingPage'
 
 function App() {
 
   return (
     <>
-     <h1 className='text-3xl text-blue-950'>Hello Welcome to Stride</h1>
+  <LandingPage/>
     </>
   )
 }
