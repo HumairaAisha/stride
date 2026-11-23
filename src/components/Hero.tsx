@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom"
+
 
 function Hero() {
   return (
@@ -9,9 +11,9 @@ function Hero() {
             <p className="text-teal-900 font-semibold text-2xl">You've learned enough to start building.</p>
             <p className="text-teal-800 py-2">Find a project that fits your skills, follows your interests, and challenges you to grow.</p>
          </div>
-        <div className="pt-4">
-          <button className="bg-teal-950 text-gray-200 w-full rounded-md p-2 font-semibold cursor-pointer">Find you next project</button>
-        </div>
+       <div className="py-3">
+         <Link to="/profile" className="bg-teal-950 text-gray-200 w-full rounded-md p-2 font-semibold cursor-pointer">Find you next project</Link>
+       </div>
          <p className="text-[#4c644c] text-xs py-2">Less guessing. More building</p>
       
       </section>
