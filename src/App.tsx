@@ -1,11 +1,19 @@
 import './index.css'
 import LandingPage from './Pages/LandingPage'
+import Profile from './Pages/Profile'
+import { Routes, Route } from 'react-router-dom'
+
 
 function App() {
 
   return (
     <>
-  <LandingPage/>
+    <Routes>
+      <Route path='/' element={<LandingPage/>}/>
+      <Route path='/profile' element={<Profile/>}/>
+    </Routes>
+
+  
     </>
   )
 }
