@@ -1,25 +1,27 @@
 
 import type { Experience } from "./types";
+import { IconSeedling, IconTrendingUp,  IconRocket } from "@tabler/icons-react"
+
 
 export const experienLevels = [
    {
       level: "Beginner",
       description: "I'm learning the fundamentals and ready to start building simple projects.",
-      icon: "iconSpeeding"
+      icon: IconSeedling
    },
    {
       level: "Intermediate",
       description: "I understand the fundamentals and can build applications with some complexity.",
-      icon: "trending-up",
+      icon: IconTrendingUp,
    },
 
    {
       level: "Advanced",
       description:  "I'm comfortable building complex applications and tackling challenging problems.",
-      icon: "rocket",
+      icon: IconRocket,
    },
 ] satisfies {
    level: Experience,
    description: string,
-   icon: string
+   icon: typeof IconSeedling
 } []
