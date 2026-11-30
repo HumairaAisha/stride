@@ -3,7 +3,7 @@ import type { Experience } from "./types";
 import { IconSeedling, IconTrendingUp,  IconRocket } from "@tabler/icons-react"
 
 
-export const experienLevels = [
+export const experienceLevels = [
    {
       level: "Beginner",
       description: "I'm learning the fundamentals and ready to start building simple projects.",
