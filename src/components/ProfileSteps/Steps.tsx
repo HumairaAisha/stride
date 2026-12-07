@@ -16,7 +16,7 @@ function Steps() {
         {step === 1 && <StepOne level={levelType} setLevel={setLevelType} step={step} totalSteps={total_steps}/> }
         {step === 2 && <p>Hello</p>}
       </div>
-      <div className="flex gap-3 mt-4">
+      <div className="flex gap-3">
         {step > 1 && (
           <button type="button"
         onClick={() => setStep(step - 1)}
@@ -30,7 +30,7 @@ function Steps() {
             <button type="button"
             disabled={!goNextStep}
             onClick={() => setStep(step - 1)}
-            className="flex-1 py-2 rounded-lg px-2 bg-teal-900 text-white font-semibold disabled:opacity-40 disabled:cursor-not-allowed"
+            className="flex-1 py-2 rounded-lg px-2 bg-teal-900 text-white font-semibold disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
             >
               Next
             </button>
