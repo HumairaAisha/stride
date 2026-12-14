@@ -12,7 +12,7 @@ type StepOneProps = {
 
 function StepOne({level, setLevel, step, totalSteps }: StepOneProps) {
   return (
-    <div className="px-2">
+    <div className="px-2 border ">
       <div className="flex justify-between">
    <h1 className="text-teal-900 text-2xl font-medium py-2">Stride</h1>
    <p className="text-sm">PROFILE SETUP</p>
