@@ -1,5 +1,6 @@
 import type { Technology } from "../../data/types"
 import { technologyType } from "../../data/types"
+import { IconCheck } from "@tabler/icons-react"
 
 type StepTwoProps = {
    techStack : Technology []
@@ -22,18 +23,26 @@ function StepTwo({ techStack, setTechStack, step, totalSteps }: StepTwoProps) {
 <div className="bg-white rounded-md p-4">
    <p className="text-teal-800 text-lg font-medium">What are you comfortable building with?</p>
    <p className="text-teal-800 text-sm">Select the technologies you currently use or learning.</p>
-   <div className="">
-      {technologyType.map((tech) => (
-         <div key={tech}>
-            <label className="">
-               <input type="checkbox"
+   <div className="flex gap-2 py-4">
+      {technologyType.map((tech) => {
+         const isSelected = techStack.includes(tech)
+
+         return (
+            <div key={tech} className="flex">
+            <label className={`flex items-center justify-between cursor-pointer rounded-lg border-2 p-3 ${
+  isSelected ? "border-teal-900 bg-teal-50" : "border-gray-300"
+}`}>
+               <input type="checkbox" 
                checked={techStack.includes(tech)}
-               onChange={() => setTechStack(techStack)}
+               onChange={() => setTechStack(isSelected ? techStack.filter((item) => item !== tech) : [...techStack, tech])}
+               className="sr-only"
                /> 
                {tech}
+               {isSelected && <IconCheck size={20}/>}
             </label>
          </div>
-      ))}
+         )
+      })}
    </div>
 </div>
 
