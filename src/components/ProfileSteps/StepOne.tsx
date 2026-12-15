@@ -12,7 +12,7 @@ type StepOneProps = {
 
 function StepOne({level, setLevel, step, totalSteps }: StepOneProps) {
   return (
-    <div className="px-2 border ">
+    <div className="px-2">
       <div className="flex justify-between">
    <h1 className="text-teal-900 text-2xl font-medium py-2">Stride</h1>
    <p className="text-sm">PROFILE SETUP</p>
@@ -28,7 +28,7 @@ function StepOne({level, setLevel, step, totalSteps }: StepOneProps) {
           const isSelected = level === item.level
 
           return (
-   <div className="py-4" key={item.level}>
+   <div className="py-2" key={item.level}>
              <button type="button"
           onClick={() => setLevel(item.level)}
             className={`w-full flex items-start gap-4 text-left p-4 rounded-lg border-2 cursor-pointer transition border-gray-400 ${
