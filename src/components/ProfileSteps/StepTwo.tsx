@@ -10,7 +10,7 @@ type StepTwoProps = {
 }
 function StepTwo({ techStack, setTechStack, step, totalSteps }: StepTwoProps) {
   return (
-    <div>
+    <div className="px-2">
       <div className="flex justify-between">
    <h1 className="text-teal-900 text-2xl font-medium py-2">Stride</h1>
    <p className="text-sm">PROFILE SETUP</p>
@@ -23,13 +23,13 @@ function StepTwo({ techStack, setTechStack, step, totalSteps }: StepTwoProps) {
 <div className="bg-white rounded-md p-4">
    <p className="text-teal-800 text-lg font-medium">What are you comfortable building with?</p>
    <p className="text-teal-800 text-sm">Select the technologies you currently use or learning.</p>
-   <div className="flex gap-2 py-4">
+   <div className="grid grid-cols-2 md:grid-cols-4 gap-3 py-4">
       {technologyType.map((tech) => {
          const isSelected = techStack.includes(tech)
 
          return (
-            <div key={tech} className="flex">
-            <label className={`flex items-center justify-between cursor-pointer rounded-lg border-2 p-3 ${
+            <div key={tech} className="py-2">
+            <label className={`w-full flex items-center justify-between cursor-pointer rounded-lg border-2 p-3 text-sm ${
   isSelected ? "border-teal-900 bg-teal-50" : "border-gray-300"
 }`}>
                <input type="checkbox" 
