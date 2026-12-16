@@ -39,7 +39,7 @@ function StepOne({level, setLevel, step, totalSteps }: StepOneProps) {
           >
             <Icon
                 size={28}
-                className={isSelected ? "text-teal-800" : "text-gray-400"}
+                className={`font-semibold text-xl{${isSelected ? "text-teal-800" : "text-gray-400"}`}
               />
               <div>
                 <p className={`font-semibold text-xl ${isSelected ? "text-teal-800" : "text-gray-800"}`}>{item.level} 
