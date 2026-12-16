@@ -15,17 +15,17 @@ function Steps() {
 
    const goNextStep = step  === 1 ? levelType !== null : true
   return (
-    <div className="bg-gray-200 flex items-center justify-center p-2">
+    <div className="bg-gray-200 min-h-dvh flex p-2">
      <div className="w-full">
-       <div className="flex-1">
+       <div>
         {step === 1 && <StepOne level={levelType} setLevel={setLevelType} step={step} totalSteps={total_steps}/> }
         {step === 2 && <StepTwo techStack={selectTech} setTechStack={setSelectTech} step={step} totalSteps={total_steps}/>}
       </div>
-      <div className="flex gap-3">
+      <div className="flex gap-3 p-2">
         {step > 1 && (
           <button type="button"
         onClick={() => setStep(step - 1)}
-        className="px-4 py-3 rounded-lg border-2 border-teal-900 text-teal-900 cursor-pointer"
+        className="w-32 py-3 rounded-lg border-2 border-teal-900 text-teal-900 cursor-pointer"
         >
           Previous
           </button>
@@ -35,7 +35,7 @@ function Steps() {
             <button type="button"
             disabled={!goNextStep}
             onClick={() => setStep(step + 1)}
-            className="flex-1 py-2 rounded-lg px-2 bg-teal-900 text-white font-semibold disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
+            className="w-32 py-3 rounded-lg border-2 border-teal-900 bg-teal-900 text-white font-semibold disabled:opacity-40 disabled:cursor-not-allowed cursor-pointer"
             >
               Next
             </button>
